@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Product Colors */
+    --color-brand: #CA3884;
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+    /* Shape Colors */
+    --background-primary: #F4F5FB;
+    --background-secondary: #FFFFFF;
+    /* Text Colors */
+    --content-primary: #080b12;
+    --content-secondary: #374151;
+    --content-tertiary: #9CA3AF;
+    --always-white: #FFFFFF;
+    /* Border Colors */
+    --border-primary: #D1D5DB;
+    --border-hover: #B9C2D0;
+    /* Font Family */
+    --font-family: "Inter", sans-serif;
+    /* Text Size */
+    --text-title: 700 24px/32px var(--font-family);
+    --text-label: 600 16px/20px var(--font-family);
+    --text-paragraph: 500 16px/20px var(--font-family);
+    --text-link: 500 14px/16px var(--font-family);
+}
+
+body {
+    font: var(--text-paragraph);
+    color: var(--content-secondary);
+    background-color: var(--background-primary);
+}
+
+#all-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: auto;
+
+    width: 627px;
+
+    max-width: 100%;
+    max-height: 100vh;
+}
+
+#brand-title {
+    margin-top: 25px;
+}
+
+/* Header */
+header {
+    margin-top: 62px;
+    margin-right: 391px;
+}
+
+header a {
+    text-decoration: none;
+    margin-left: 4px;
+    font: var(--text-link);
+    color: var(--color-brand);
+}
+
+#page-title {
+    font: var(--text-title);
+    color: var(--content-primary);
+}
+
+/* Form */
+.form {
+    display: flex;
+    gap: 16px;
+
+    margin-top: 44px;
+}
+
+.form input {
+    width: 451px;
+    height: 44px;
+    padding-block: 11px;
+    padding-inline: 18px;
+    border-radius: 12px;
+    border: 2px solid var(--border-primary);
+}
+
+.form input:hover {
+    border: 2px solid var(--border-hover);
+}
+
+/* Add item button */
+.add-item-button {
+    font: var(--text-label);
+    color: var(--always-white);
+    background-color: var(--color-brand);
+    width: 160px;
+    height: 44px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+}
+
+.add-item-button:hover {
+    background-color: var(--color-brand-hover);
+    cursor: pointer;
+}
+
+/* List items */
+.list-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 40px;
+}
+
+.list-items .item {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+    width: 627px;
+    height: 49px;
+
+    border-radius: 12px;
+    padding-inline: 12px;
+    background-color: var(--background-secondary);
+}
+
+.list-items .item label {
+    width: 173px;
+    align-content: center;
+
+    font: var(--text-paragraph);
+    color: var(--content-secondary);
+
+    margin-right: 358px;
+}
+
+.list-items .delete-button {
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    margin-block: 8.5px;
+    background-size: cover;
+    border: none;
+    background-color: var(--background-secondary);
+}
+
+/* Removed item alert */
+#removed-item-alert {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 36px;
+    font: var(--text-label);
+    color: var(--always-white);
+
+    border-radius: 12px;
+    background-color: var(--color-danger);
+    padding: 12px;
+}
+
+#removed-item-alert label {
+    width: 547px;
+}
+
+.close-button {
+    background-color: #00000000;
+    border: none;
+    cursor: pointer;
+}
+
+/* Smaller screens */
+@media (width <= 768px) {
+    #all-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        margin: auto;
+
+        width: 391px;
+
+        max-width: 100%;
+        max-height: 100vh;
+    }
+
+    #brand-title {
+        display: none;
+    }
+
+    header {
+        margin-top: 34px;
+        margin-right: 84px;
+    }
+
+    /* Form */
+    .form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        margin-top: 44px;
+    }
+
+    .form input {
+        width: 326px;
+        height: 44px;
+        border-radius: 12px;
+        border: 2px solid var(--border-primary);
+    }
+
+    /* Add item button */
+    .add-item-button {
+        font: var(--text-label);
+        color: var(--always-white);
+        background-color: var(--color-brand);
+        width: 326px;
+        height: 44px;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 12px;
+    }
+
+    .add-item-button:hover {
+        background-color: var(--color-brand-hover);
+        cursor: pointer;
+    }
+
+    /* List items */
+    .list-items .item {
+        width: 326px;
+    }
+
+    .list-items .item label {
+        margin-right: 58px;
+    }
+
+    /* Alert */
+    #removed-item-alert label {
+        width: 247px;
+    }
+}

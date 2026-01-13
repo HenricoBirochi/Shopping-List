@@ -1,15 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shopping List</title>
 
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
+    <div id="all-content">
+        <h1 id="brand-title">quicklist</h1>
 
+        <header>
+            <a href="#">Voltar</a>
+            <h1 id="page-title">Compras da Semana</h1>
+        </header>
+
+        <main>
+            <form class="form">
+                <input type="text" placeholder="Adicione um novo item">
+                <button class="add-item-button" type="submit">Adicionar item</button>
+            </form>
+
+            <div class="list-items">
+                <div class="item">
+                    <input type="checkbox">
+                    <label>Pão de Forma</label>
+                    <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox">
+                    <label>Café Preto</label>
+                    <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox">
+                    <label>Suco de Laranja</label>
+                    <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox">
+                    <label>Bolacha</label>
+                    <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
+                </div>
+            </div>
+
+            <div id="removed-item-alert">
+                <img src="./icons/alert-circle-stroke-rounded.svg" alt="Ícone de alerta">
+                <label>O item foi removido da lista</label>
+                <button class="close-button"><img src="./icons/multiplication-sign-stroke-rounded.svg" alt="Ícone de fechamento"></button>
+            </div>
+        </main>
+    </div>
 
     <script src="./script.js"></script>
 </body>
