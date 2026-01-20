@@ -24,30 +24,30 @@
 
         <main>
             <form class="form">
-                <input type="text" placeholder="Adicione um novo item">
+                <input id="new-item-input" type="text" placeholder="Adicione um novo item">
                 <button class="add-item-button" type="submit">Adicionar item</button>
             </form>
 
             <div class="list-items">
-                <div class="item">
+                <div id="item-1" class="item">
                     <input type="checkbox">
                     <label>Pão de Forma</label>
                     <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
                 </div>
 
-                <div class="item">
+                <div id="item-2" class="item">
                     <input type="checkbox">
                     <label>Café Preto</label>
                     <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
                 </div>
 
-                <div class="item">
+                <div id="item-3" class="item">
                     <input type="checkbox">
                     <label>Suco de Laranja</label>
                     <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
                 </div>
 
-                <div class="item">
+                <div id="item-4" class="item">
                     <input type="checkbox">
                     <label>Bolacha</label>
                     <button class="delete-button"><img src="./icons/delete-02-stroke-rounded.svg" alt="Ícone de lixo"></button>
@@ -57,7 +57,7 @@
             <div id="removed-item-alert">
                 <img src="./icons/alert-circle-stroke-rounded.svg" alt="Ícone de alerta">
                 <label>O item foi removido da lista</label>
-                <button class="close-button"><img src="./icons/multiplication-sign-stroke-rounded.svg" alt="Ícone de fechamento"></button>
+                <button id="close-removed-item-alert" class="close-button"><img src="./icons/multiplication-sign-stroke-rounded.svg" alt="Ícone de fechamento"></button>
             </div>
         </main>
     </div>
